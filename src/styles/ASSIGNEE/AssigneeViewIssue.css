@@ -1,0 +1,127 @@
+.assignee-issue-page {
+  min-height: 100vh;
+  padding: 48px 24px;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(183, 237, 98, 0.22), transparent 26rem),
+    radial-gradient(circle at 90% 10%, rgba(121, 184, 61, 0.14), transparent 30rem),
+    var(--paper);
+}
+
+.assignee-issue-shell {
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.assignee-issue-back {
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.assignee-issue-card {
+  overflow: hidden;
+  border: none;
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+}
+
+.assignee-issue-hero {
+  padding: 36px 40px 28px;
+  color: #f8fff5;
+  background: linear-gradient(135deg, var(--ink) 0%, #23342a 55%, var(--lime-dark) 150%);
+}
+
+.assignee-issue-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(183, 237, 98, 0.18);
+  color: var(--lime);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.assignee-issue-title {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.assignee-issue-priority {
+  padding: 8px 16px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.assignee-issue-chip {
+  padding: 6px 14px;
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.assignee-issue-description {
+  margin-top: 8px;
+  margin-bottom: 28px;
+  color: var(--ink-soft);
+  font-size: 1.02rem;
+  line-height: 1.6;
+}
+
+.assignee-meta-tile {
+  height: 100%;
+  padding: 16px 18px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.assignee-meta-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.assignee-meta-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ink-soft);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.assignee-meta-value {
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.assignee-status-tile {
+  border: 2px solid var(--lime-dark);
+  background: linear-gradient(160deg, rgba(183, 237, 98, 0.16), var(--surface));
+}
+
+.assignee-status-editor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 20px 24px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--surface);
+}
+
+.assignee-status-editor .form-select {
+  max-width: 220px;
+}

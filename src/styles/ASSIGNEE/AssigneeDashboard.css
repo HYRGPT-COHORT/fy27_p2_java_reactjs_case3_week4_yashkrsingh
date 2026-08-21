@@ -1,0 +1,87 @@
+.assignee-dashboard-header h1 {
+  background: linear-gradient(120deg, var(--ink) 20%, var(--lime-dark) 120%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.assignee-status-column {
+  position: relative;
+  overflow: hidden;
+  border: none;
+  border-top: 6px solid transparent;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.assignee-status-column:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 55px rgba(31, 48, 35, 0.14);
+}
+
+.assignee-status-column .status-column-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.assignee-status-column .status-column-header span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 26px;
+  height: 26px;
+  padding: 0 8px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.assignee-status-column--todo {
+  border-top-color: #e6533c;
+  background: linear-gradient(180deg, rgba(230, 83, 60, 0.08), var(--surface) 90px);
+}
+.assignee-status-column--todo .status-column-header span {
+  background: #e6533c;
+}
+
+.assignee-status-column--development {
+  border-top-color: #f0a63b;
+  background: linear-gradient(180deg, rgba(240, 166, 59, 0.1), var(--surface) 90px);
+}
+.assignee-status-column--development .status-column-header span {
+  background: #f0a63b;
+}
+
+.assignee-status-column--testing {
+  border-top-color: #3b9ef0;
+  background: linear-gradient(180deg, rgba(59, 158, 240, 0.1), var(--surface) 90px);
+}
+.assignee-status-column--testing .status-column-header span {
+  background: #3b9ef0;
+}
+
+.assignee-status-column--completed {
+  border-top-color: var(--lime-dark);
+  background: linear-gradient(180deg, rgba(121, 184, 61, 0.12), var(--surface) 90px);
+}
+.assignee-status-column--completed .status-column-header span {
+  background: var(--lime-dark);
+}
+
+.assignee-issue-card {
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.assignee-issue-card:hover {
+  transform: translateY(-2px) scale(1.01);
+  border-color: var(--lime-dark);
+  box-shadow: var(--shadow);
+}

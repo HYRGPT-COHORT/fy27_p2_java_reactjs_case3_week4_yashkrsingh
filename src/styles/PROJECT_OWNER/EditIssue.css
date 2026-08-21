@@ -1,0 +1,63 @@
+.edit-issue-page {
+  min-height: 100vh;
+  padding: 48px 24px;
+  background:
+    radial-gradient(circle at 12% 0%, rgba(183, 237, 98, 0.22), transparent 26rem),
+    radial-gradient(circle at 90% 10%, rgba(121, 184, 61, 0.14), transparent 30rem),
+    var(--paper);
+}
+
+.edit-issue-shell {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.edit-issue-back {
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.edit-issue-card {
+  overflow: hidden;
+  border: none;
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+}
+
+.edit-issue-hero {
+  padding: 32px 40px 24px;
+  color: #f8fff5;
+  background: linear-gradient(135deg, var(--ink) 0%, #23342a 55%, var(--lime-dark) 150%);
+}
+
+.edit-issue-eyebrow {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(183, 237, 98, 0.18);
+  color: var(--lime);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.edit-issue-title {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.edit-issue-form {
+  padding: 32px 40px 40px;
+}
+
+.edit-issue-readonly {
+  padding: 10px 14px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  background: var(--paper);
+}
